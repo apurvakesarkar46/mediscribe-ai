@@ -1,0 +1,47 @@
+{
+  "dataset_type": "synthetic_fictional_30_samples",
+  "total_samples": 30,
+  "note": "Measured on synthetic text transcripts. Real-world audio ASR WER/CER requires running faster-whisper against recorded clinical audio.",
+  "language_identification_accuracy": 1.0,
+  "per_language_id": {
+    "en": {
+      "count": 10,
+      "lang_ok": 10
+    },
+    "hi": {
+      "count": 10,
+      "lang_ok": 10
+    },
+    "kn": {
+      "count": 10,
+      "lang_ok": 10
+    }
+  },
+  "nlp_metrics": {
+    "symptom_extraction": {
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "medication_extraction": {
+      "tp": 27,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "negation_detection": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "soap_completeness_rate": 1.0
+}

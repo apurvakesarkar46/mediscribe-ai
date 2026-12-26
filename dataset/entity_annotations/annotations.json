@@ -1,0 +1,386 @@
+[
+  {
+    "sample_id": "EN-001",
+    "language": "en",
+    "expected_symptoms": [
+      "Fever",
+      "Headache"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": [
+      "Diabetes mellitus"
+    ]
+  },
+  {
+    "sample_id": "EN-002",
+    "language": "en",
+    "expected_symptoms": [
+      "Cough",
+      "Sore throat"
+    ],
+    "expected_medications": [
+      "Cetirizine"
+    ],
+    "expected_negations": [
+      "Fever",
+      "Shortness of breath"
+    ]
+  },
+  {
+    "sample_id": "EN-003",
+    "language": "en",
+    "expected_symptoms": [
+      "Dizziness"
+    ],
+    "expected_medications": [
+      "Amlodipine"
+    ],
+    "expected_negations": []
+  },
+  {
+    "sample_id": "EN-004",
+    "language": "en",
+    "expected_symptoms": [
+      "Abdominal pain",
+      "Nausea"
+    ],
+    "expected_medications": [
+      "Pantoprazole"
+    ],
+    "expected_negations": [
+      "Vomiting"
+    ]
+  },
+  {
+    "sample_id": "EN-005",
+    "language": "en",
+    "expected_symptoms": [
+      "Body ache",
+      "Chills",
+      "Fatigue"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": [
+      "No known allergies"
+    ]
+  },
+  {
+    "sample_id": "EN-006",
+    "language": "en",
+    "expected_symptoms": [],
+    "expected_medications": [
+      "Metformin"
+    ],
+    "expected_negations": []
+  },
+  {
+    "sample_id": "EN-007",
+    "language": "en",
+    "expected_symptoms": [
+      "Skin rash"
+    ],
+    "expected_medications": [
+      "Levocetirizine"
+    ],
+    "expected_negations": []
+  },
+  {
+    "sample_id": "EN-008",
+    "language": "en",
+    "expected_symptoms": [
+      "Diarrhea",
+      "Vomiting"
+    ],
+    "expected_medications": [
+      "Oral Rehydration Salts (ORS)"
+    ],
+    "expected_negations": [
+      "Asthma"
+    ]
+  },
+  {
+    "sample_id": "EN-009",
+    "language": "en",
+    "expected_symptoms": [
+      "Nasal congestion",
+      "Common cold"
+    ],
+    "expected_medications": [
+      "Cetirizine"
+    ],
+    "expected_negations": [
+      "Chest pain"
+    ]
+  },
+  {
+    "sample_id": "EN-010",
+    "language": "en",
+    "expected_symptoms": [
+      "Musculoskeletal pain"
+    ],
+    "expected_medications": [
+      "Ibuprofen"
+    ],
+    "expected_negations": [
+      "Fever"
+    ]
+  },
+  {
+    "sample_id": "HI-001",
+    "language": "hi",
+    "expected_symptoms": [
+      "Fever",
+      "Headache"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": [
+      "Diabetes mellitus"
+    ]
+  },
+  {
+    "sample_id": "HI-002",
+    "language": "hi",
+    "expected_symptoms": [
+      "Cough",
+      "Sore throat"
+    ],
+    "expected_medications": [
+      "Cetirizine"
+    ],
+    "expected_negations": [
+      "Fever"
+    ]
+  },
+  {
+    "sample_id": "HI-003",
+    "language": "hi",
+    "expected_symptoms": [
+      "Dizziness"
+    ],
+    "expected_medications": [],
+    "expected_negations": []
+  },
+  {
+    "sample_id": "HI-004",
+    "language": "hi",
+    "expected_symptoms": [
+      "Abdominal pain",
+      "Vomiting"
+    ],
+    "expected_medications": [
+      "Pantoprazole"
+    ],
+    "expected_negations": [
+      "No known allergies"
+    ]
+  },
+  {
+    "sample_id": "HI-005",
+    "language": "hi",
+    "expected_symptoms": [
+      "Body ache",
+      "Fatigue"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": [
+      "Asthma"
+    ]
+  },
+  {
+    "sample_id": "HI-006",
+    "language": "hi",
+    "expected_symptoms": [
+      "Diarrhea"
+    ],
+    "expected_medications": [
+      "Oral Rehydration Salts (ORS)"
+    ],
+    "expected_negations": [
+      "Chest pain"
+    ]
+  },
+  {
+    "sample_id": "HI-007",
+    "language": "hi",
+    "expected_symptoms": [],
+    "expected_medications": [
+      "Metformin"
+    ],
+    "expected_negations": []
+  },
+  {
+    "sample_id": "HI-008",
+    "language": "hi",
+    "expected_symptoms": [
+      "Common cold",
+      "Cough"
+    ],
+    "expected_medications": [
+      "Cetirizine"
+    ],
+    "expected_negations": [
+      "Shortness of breath"
+    ]
+  },
+  {
+    "sample_id": "HI-009",
+    "language": "hi",
+    "expected_symptoms": [
+      "Fever",
+      "Headache"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": [
+      "X-ray"
+    ]
+  },
+  {
+    "sample_id": "HI-010",
+    "language": "hi",
+    "expected_symptoms": [
+      "Fatigue",
+      "Dizziness"
+    ],
+    "expected_medications": [],
+    "expected_negations": [
+      "Hypertension"
+    ]
+  },
+  {
+    "sample_id": "KN-001",
+    "language": "kn",
+    "expected_symptoms": [
+      "Fever",
+      "Headache"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": [
+      "Diabetes mellitus"
+    ]
+  },
+  {
+    "sample_id": "KN-002",
+    "language": "kn",
+    "expected_symptoms": [
+      "Cough",
+      "Sore throat"
+    ],
+    "expected_medications": [
+      "Cetirizine"
+    ],
+    "expected_negations": [
+      "Fever"
+    ]
+  },
+  {
+    "sample_id": "KN-003",
+    "language": "kn",
+    "expected_symptoms": [],
+    "expected_medications": [
+      "Metformin"
+    ],
+    "expected_negations": []
+  },
+  {
+    "sample_id": "KN-004",
+    "language": "kn",
+    "expected_symptoms": [
+      "Abdominal pain",
+      "Vomiting"
+    ],
+    "expected_medications": [
+      "Pantoprazole"
+    ],
+    "expected_negations": [
+      "No known allergies"
+    ]
+  },
+  {
+    "sample_id": "KN-005",
+    "language": "kn",
+    "expected_symptoms": [
+      "Body ache",
+      "Fatigue"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": [
+      "Hypertension"
+    ]
+  },
+  {
+    "sample_id": "KN-006",
+    "language": "kn",
+    "expected_symptoms": [
+      "Common cold",
+      "Cough"
+    ],
+    "expected_medications": [
+      "Cetirizine"
+    ],
+    "expected_negations": [
+      "Shortness of breath"
+    ]
+  },
+  {
+    "sample_id": "KN-007",
+    "language": "kn",
+    "expected_symptoms": [
+      "Diarrhea"
+    ],
+    "expected_medications": [
+      "Oral Rehydration Salts (ORS)"
+    ],
+    "expected_negations": [
+      "Chest pain"
+    ]
+  },
+  {
+    "sample_id": "KN-008",
+    "language": "kn",
+    "expected_symptoms": [
+      "Dizziness",
+      "Fatigue"
+    ],
+    "expected_medications": [],
+    "expected_negations": [
+      "Asthma"
+    ]
+  },
+  {
+    "sample_id": "KN-009",
+    "language": "kn",
+    "expected_symptoms": [
+      "Fever",
+      "Headache"
+    ],
+    "expected_medications": [
+      "Paracetamol"
+    ],
+    "expected_negations": []
+  },
+  {
+    "sample_id": "KN-010",
+    "language": "kn",
+    "expected_symptoms": [
+      "Abdominal pain"
+    ],
+    "expected_medications": [
+      "Pantoprazole"
+    ],
+    "expected_negations": []
+  }
+]

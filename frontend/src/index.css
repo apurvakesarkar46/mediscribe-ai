@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f6f9fc;
+    color: #0f172a;
+  }
+}
+
+@layer components {
+  .ms-card {
+    @apply bg-white rounded-2xl border border-slate-200/80 shadow-card;
+  }
+  .ms-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-medical-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm transition hover:bg-medical-700 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .ms-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-white border border-slate-200 px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50 hover:border-slate-300 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .ms-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-rose-700 disabled:opacity-50;
+  }
+  .ms-input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:border-medical-600 focus:outline-none focus:ring-2 focus:ring-medical-600/15;
+  }
+  .ms-label {
+    @apply block text-xs font-semibold uppercase tracking-wide text-slate-600 mb-1.5;
+  }
+}

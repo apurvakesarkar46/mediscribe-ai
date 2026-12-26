@@ -1,0 +1,8 @@
+# Optional heavy ML dependencies for local GPU/CPU Whisper ASR & spaCy NLP
+# Install with: pip install -r requirements-ml.txt
+faster-whisper>=1.0.3
+openai-whisper>=20240930
+spacy>=3.7.5
+librosa>=0.10.2
+soundfile>=0.12.1
+numpy>=1.26.4

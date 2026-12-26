@@ -1,0 +1,59 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Databases & Runtime Storage (never commit patient data or audio!)
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/
+storage/
+uploads/
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.ogg
+*.pdf
+!docs/*.pdf
+
+# Model Weights & Caches
+models_cache/
+.cache/
+*.pt
+*.bin
+*.onnx
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.zip

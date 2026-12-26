@@ -1,0 +1,54 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: mediscribe-db
+    environment:
+      POSTGRES_DB: mediscribe
+      POSTGRES_USER: mediscribe
+      POSTGRES_PASSWORD: change_me_in_production
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mediscribe"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+    container_name: mediscribe-backend
+    environment:
+      APP_ENV: development
+      DATABASE_URL: postgresql+psycopg2://mediscribe:change_me_in_production@db:5432/mediscribe
+      JWT_SECRET_KEY: replace-with-a-strong-random-secret-key-at-least-32-chars
+      CORS_ORIGINS: http://localhost:5173,http://localhost:3000,http://localhost
+      AUDIO_STORAGE_PATH: /app/storage/audio
+      REPORT_STORAGE_PATH: /app/storage/reports
+      ASR_PROVIDER: auto
+      LLM_PROVIDER: local-extractive
+      CHATBOT_ENABLED: "true"
+    ports:
+      - "8000:8000"
+    volumes:
+      - mediscribe_storage:/app/storage
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: /api
+    container_name: mediscribe-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  mediscribe_storage:
