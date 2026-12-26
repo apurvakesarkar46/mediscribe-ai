@@ -2,35 +2,9 @@
 
 ### AI-Powered Multilingual Clinical Documentation Platform
 
-<p align="center">
-  <strong>Intelligent Clinical Documentation. Simplified Healthcare Workflows.</strong>
-</p>
+Intelligent Clinical Documentation. Simplified Healthcare Workflows.
 
-<p align="center">
-  An AI-powered healthcare documentation platform integrating audio processing, speech recognition, medical NLP, SOAP note generation, chatbot assistance, and PDF documentation.
-</p>
-
----
-
-## Table of Contents
-
-1. [Project Overview](#-project-overview)
-2. [Problem Statement](#-problem-statement)
-3. [Key Features](#-key-features)
-4. [System Architecture](#-system-architecture)
-5. [Technology Stack](#-technology-stack)
-6. [Project Structure](#-project-structure)
-7. [Application Workflow](#-application-workflow)
-8. [Installation and Setup](#-installation-and-setup)
-9. [Running the Application](#-running-the-application)
-10. [API Documentation](#-api-documentation)
-11. [Database and Migrations](#-database-and-migrations)
-12. [Testing](#-testing)
-13. [Security and Privacy](#-security-and-privacy)
-14. [Future Enhancements](#-future-enhancements)
-15. [License](#-license)
-
----
+An AI-powered healthcare documentation platform integrating audio processing, speech recognition, medical NLP, SOAP note generation, chatbot assistance, and PDF documentation.
 
 ## 1. Project Overview
 
@@ -593,17 +567,6 @@ Potential areas for future development include:
 
 ---
 
-Example Git workflow:
-
-```bash
-git checkout -b feature/your-feature-name
-
-git add .
-
-git commit -m "Add: describe your changes"
-
-git push origin feature/your-feature-name
-```
 
 ---
 
